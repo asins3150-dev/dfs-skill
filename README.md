@@ -1,3 +1,5 @@
+**English** | [Русский](README.ru.md)
+
 # Pathfind
 
 **One change, one check, a clean way back.**
@@ -137,7 +139,8 @@ Example:
 
 - `skills/pathfind/SKILL.md`: instructions for the agent
 - `skills/pathfind/assets/icon.svg`: icon
-- `docs/`: the cube diagram for light and dark themes
+- `ru/pathfind/`: the Russian version of the skill
+- `docs/`: the cube diagram for light and dark themes, in both languages
 
 ## License
 
